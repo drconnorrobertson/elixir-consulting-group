@@ -1,0 +1,4 @@
+Scenario,Current monthly cost,Current billed months,Alternative monthly cost,Alternative billed months,One-time costs,First-year total,Difference from keeping current,Notice deadline,Source reference,Next decision
+Keep current,1200,12,0,0,0,14400,0,,Fictional renewal,Confirm renewal terms
+Switch immediately,1200,0,900,12,1800,12600,-1800,,Fictional migration quote,Confirm current service can stop on day one
+Switch with three months overlap,1200,3,900,12,1800,16200,1800,,Fictional overlap scenario,Check whether notice and migration schedules can reduce overlap
